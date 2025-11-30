@@ -1,0 +1,13 @@
+# Unified solution robots.txt
+# Allow all search engines to crawl the site and API
+
+User-agent: *
+Allow: /
+
+# Sitemap location (update the domain when you know it)
+Sitemap: https://unified.golfamore.com/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Disallow truly private areas only (none for now)
